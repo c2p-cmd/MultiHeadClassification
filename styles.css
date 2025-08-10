@@ -1,0 +1,33 @@
+#image-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    margin-top: 20px;
+}
+
+#image-input {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#image-output {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#predictions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: left;
+}
+
+#predict-button {
+    visibility: hidden;
+}
+
+canvas {
+    border: 1px solid black;
+}
