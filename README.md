@@ -43,7 +43,7 @@ Converted datasets are stored as NumPy arrays with fields:
 
 The training notebook converts grayscale to RGB on-the-fly (by channel stacking) and normalizes to [0, 1]. It also applies light augmentation (small random rotation and Gaussian noise) for robustness.
 
-See `datasets/README.md` for dataset sources and conversion notes.
+See [`datasets/README.md`](./datasets/README.md) for dataset sources and conversion notes.
 
 ## Model overview
 
