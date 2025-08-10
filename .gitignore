@@ -1,0 +1,5 @@
+venv/
+.idea/
+web_app/
+datasets/
+.DS_Store
